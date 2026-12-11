@@ -16,6 +16,7 @@ Saya menangani bidang IT di [**PerspektifNusantara.com**](https://perspektifnusa
 | Aplikasi | Kegunaan | Platform |
 |---|---|---|
 | [**SuaraTeks**](https://github.com/irfanjawa-dev/suarateks) | Mengubah suara menjadi teks dan subtitle di laptop sendiri, dengan mode logat Timur/NTT | Windows |
+| [**Hubungkan Perangkat Android**](https://github.com/irfanjawa-dev/hubungkan-android) | Menampilkan dan mengendalikan layar HP dari komputer | Windows |
 | **Instan** | WhatsApp gateway dan balas otomatis | Web, Node.js |
 | **Kios Tiket Online** | Kasir tiket kapal PELNI dan DLU | Android, Web |
 | **JDMailer** | Email marketing, newsletter, dan API email | Web |
