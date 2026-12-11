@@ -4,6 +4,13 @@ Developer otodidak dan pembisnis dari Indonesia. Saya membuat aplikasi web, Andr
 
 🌐 **Portofolio:** [irfan.jastipdd.com](https://irfan.jastipdd.com)
 
+## Pekerjaan saat ini
+
+Saya menangani bidang IT di [**PerspektifNusantara.com**](https://perspektifnusantara.com). Yang sedang saya kerjakan:
+
+- Tampilan web baru beserta fitur-fitur pendukungnya
+- Aplikasi Android untuk admin
+
 ## Karya saya
 
 | Aplikasi | Kegunaan | Platform |
